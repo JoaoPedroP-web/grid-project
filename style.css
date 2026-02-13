@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eff9ff;
+}
+
+.grid {
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    grid-template-rows: auto;
+    gap: 24px;
+    width: 100%;
+    max-width: 75%;
+    margin: 20px auto;
+    padding-top: 40px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card header img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 2px solid rgba(255,255,255,0.3);
+}
+
+.card header h3 {
+    font-size: 13px;
+}
+
+.card header p {
+    font-size: 11px;
+}
+
+.card h2 {
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom: 4%;
+    max-width: 95%;
+}
+
+.card p {
+    color: #b8b8b8;
+    font-size: 14px;
+}
+
+.grid-card-purple {
+    background-color: #7541c8;
+    color: white;
+    grid-column: span 2;
+}
+
+.grid-card-gray {
+    background-color: #48556a;
+    color: white;
+}
+
+.grid-card-white-tall {
+    background-color: white;
+    color: #48556a;
+    grid-row: span 2;
+}
+
+.grid-card-white {
+    background-color: white;
+    color: #48556a;
+}
+
+.grid-card-black {
+    background-color: #19212e;
+    color: white;
+    grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+    .testimonial-grid {
+    grid-template-columns: 1fr;
+    }
+    .card-purple, .card-black, .card-white-tall {
+    grid-column: span 1;
+    grid-row: span 1;
+    }
+}
